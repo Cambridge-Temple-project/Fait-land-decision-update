@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northstowe Faith Land — The Facts So Far</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap');
+
+  :root{
+    --ink:#1c1a17;
+    --paper:#f6f3ec;
+    --card:#fffdf8;
+    --rule:#d8d0c0;
+    --accent:#9a2a2a;
+    --accent-soft:#f0e3d8;
+    --muted:#6b6557;
+    --pending:#8a6d1f;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:'Newsreader',Georgia,serif;font-size:18px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 80px;}
+
+  header.masthead{
+    border-bottom:3px double var(--ink);
+    padding:38px 0 22px;margin-bottom:8px;
+  }
+  .kicker{
+    font-family:'Fraunces',serif;font-weight:600;letter-spacing:.18em;
+    text-transform:uppercase;font-size:12px;color:var(--accent);margin:0 0 14px;
+  }
+  h1{
+    font-family:'Fraunces',serif;font-weight:900;font-size:clamp(30px,7vw,52px);
+    line-height:1.05;margin:0 0 14px;letter-spacing:-.01em;
+  }
+  .standfirst{font-size:20px;color:var(--muted);margin:0;font-style:italic;}
+
+  .statusbar{
+    background:var(--accent);color:#fff;border-radius:8px;
+    padding:18px 22px;margin:26px 0 34px;
+  }
+  .statusbar strong{font-family:'Fraunces',serif;font-weight:900;display:block;font-size:21px;margin-bottom:4px;}
+  .statusbar span{font-size:16px;opacity:.95;}
+
+  h2{
+    font-family:'Fraunces',serif;font-weight:600;font-size:25px;
+    margin:46px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--rule);
+  }
+  h2 .num{color:var(--accent);font-weight:900;margin-right:10px;}
+  p{margin:14px 0;}
+
+  .scorebox{display:flex;gap:14px;margin:22px 0;flex-wrap:wrap;}
+  .score{
+    flex:1;min-width:200px;background:var(--card);border:1px solid var(--rule);
+    border-radius:8px;padding:18px 20px;
+  }
+  .score .pct{font-family:'Fraunces',serif;font-weight:900;font-size:40px;line-height:1;}
+  .score .org{font-size:15px;color:var(--muted);margin-top:6px;}
+  .score.win{border-color:var(--accent);}
+  .score .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;}
+
+  ol.timeline{list-style:none;padding:0;margin:24px 0;}
+  ol.timeline li{
+    position:relative;padding:0 0 22px 30px;border-left:2px solid var(--rule);
+    margin-left:6px;
+  }
+  ol.timeline li:last-child{border-left:2px solid transparent;}
+  ol.timeline li::before{
+    content:"";position:absolute;left:-7px;top:4px;width:12px;height:12px;
+    border-radius:50%;background:var(--ink);
+  }
+  ol.timeline li.pending::before{background:var(--paper);border:2px solid var(--pending);}
+  .date{font-family:'Fraunces',serif;font-weight:600;font-size:15px;display:block;}
+  .pending .date{color:var(--pending);}
+  .pending .date::after{content:" · still to come";font-style:italic;font-weight:400;font-family:'Newsreader';font-size:13px;}
+  .event{font-size:16px;color:var(--ink);}
+
+  table{width:100%;border-collapse:collapse;margin:22px 0;font-size:15.5px;}
+  caption{text-align:left;font-style:italic;color:var(--muted);font-size:14px;margin-bottom:8px;}
+  th,td{border:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top;}
+  th{background:var(--accent-soft);font-family:'Fraunces',serif;font-weight:600;font-size:14px;}
+  .lang-final{color:var(--accent);font-weight:600;}
+
+  blockquote{
+    margin:22px 0;padding:16px 22px;background:var(--card);
+    border-left:4px solid var(--accent);font-style:italic;border-radius:0 6px 6px 0;
+  }
+  blockquote cite{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:8px;}
+
+  .note{
+    background:var(--accent-soft);border:1px dashed var(--accent);border-radius:8px;
+    padding:14px 18px;font-size:15px;margin:22px 0;
+  }
+
+  .sources{font-size:13.5px;color:var(--muted);line-height:1.5;}
+  .sources li{margin-bottom:7px;word-break:break-word;}
+  .sources a{color:var(--accent);}
+
+  footer.sign{
+    margin-top:54px;border-top:3px double var(--ink);padding-top:22px;font-size:15px;color:var(--muted);
+  }
+  footer.sign .org{font-family:'Fraunces',serif;font-weight:900;color:var(--ink);font-size:18px;}
+  a{color:var(--accent);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="kicker">Northstowe Phase 1 · Faith &amp; Community Land</p>
+    <h1>The Facts So Far</h1>
+    <p class="standfirst">What was decided on 27 May 2026 — and what has <em>not</em> been decided yet.</p>
+  </header>
+
+  <div class="statusbar">
+    <strong>This is a recommendation, not a final award.</strong>
+    <span>Council officers have recommended one bid. Scrutiny, Cabinet, a public appeals period, and Secretary of State consent all still lie ahead. The land has not yet been awarded.</span>
+  </div>
+
+  <h2><span class="num">1.</span>What happened on 27 May</h2>
+  <p>South Cambridgeshire District Council announced the scores from its assessment of the two bids for the first parcel of faith and community land off Stirling Road, Northstowe. Two bids were received, assessed by a panel of six council officers and two external specialists against a published scoring matrix.</p>
+
+  <div class="scorebox">
+    <div class="score win">
+      <div class="tag">Recommended</div>
+      <div class="pct">81%</div>
+      <div class="org">Northstowe Church Network (with Northstowe Muslims as anchor tenant)</div>
+    </div>
+    <div class="score">
+      <div class="tag">Second</div>
+      <div class="pct">65%</div>
+      <div class="org">Hindu Samaj Northstowe</div>
+    </div>
+  </div>
+  <p>The council stated that the higher-scoring bid is <em>now being recommended</em> for a 999-year leasehold — wording the council itself was careful to use.</p>
+
+  <h2><span class="num">2.</span>The process — and the stages still to come</h2>
+  <p>The council's own published timeline makes clear that several formal stages remain. The decision is not yet made.</p>
+  <ol class="timeline">
+    <li><span class="date">23 Jan 2025 – 23 Jan 2026</span><span class="event">Bidding window open. Two bids received.</span></li>
+    <li><span class="date">Jan – Feb 2026</span><span class="event">Bids assessed by the eight-member panel.</span></li>
+    <li><span class="date">16 Mar – 27 Apr 2026</span><span class="event">Six-week public engagement period (440 responses).</span></li>
+    <li><span class="date">27 May 2026</span><span class="event">Scores published; one bid recommended.</span></li>
+    <li class="pending"><span class="date">4 June 2026</span><span class="event">Scrutiny &amp; Overview Committee reviews the recommendation.</span></li>
+    <li class="pending"><span class="date">23 June 2026</span><span class="event">Cabinet makes the final decision.</span></li>
+    <li class="pending"><span class="date">July 2026</span><span class="event">One-month public appeals period.</span></li>
+    <li class="pending"><span class="date">After that</span><span class="event">Consent required from the Secretary of State before any lease can be granted (the land has not yet transferred to the council).</span></li>
+  </ol>
+
+  <h2><span class="num">3.</span>"Recommended" vs "won" — how it was reported</h2>
+  <p>The council and the recommended bidder both described the outcome accurately, as a recommendation. Much of the wider coverage described it as a settled win.</p>
+  <table>
+    <caption>How the same event was described, by source.</caption>
+    <thead>
+      <tr><th>Source</th><th>How it described the outcome</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>SCDC press release</td><td>"now being recommended for a 999-year leasehold agreement," with the 4 June and 23 June meetings named</td></tr>
+      <tr><td>Recommended bidder's own website</td><td>a "milestone," noting "there are still formal council steps to follow"</td></tr>
+      <tr><td>BBC News</td><td class="lang-final">"Christian group <em>to run</em> Northstowe's first community hub"</td></tr>
+      <tr><td>Cambridgeshire Live</td><td class="lang-final">"Religious group <em>wins</em> bid for 999-year land leasehold"</td></tr>
+      <tr><td>Premier Christian News</td><td class="lang-final">"Christian group <em>wins</em> bid…"; council "<em>selected</em>" the network</td></tr>
+    </tbody>
+  </table>
+  <p>Most coverage placed the remaining stages low in the article or omitted them. None of the news coverage reviewed mentioned the July appeals period or the Secretary of State consent still required.</p>
+
+  <h2><span class="num">4.</span>What the council itself said</h2>
+  <blockquote>
+    The higher-scoring group "is now being recommended for a 999-year leasehold agreement… The details will be discussed at Council's upcoming Scrutiny and Overview Committee meeting on Thursday 4 June before a final decision is made at a Cabinet meeting on Tuesday 23 June."
+    <cite>— South Cambridgeshire District Council press release, 27 May 2026</cite>
+  </blockquote>
+  <p>In other words, by the council's own account, no final decision has been taken. The community can still make its views known at the stages that remain.</p>
+
+  <h2><span class="num">5.</span>Why this matters to our community</h2>
+  <p>Thousands of Hindu families live across Cambridgeshire with no dedicated temple in the immediate area, and no realistic option for daily or elderly worship close to home. This was the first of several land opportunities planned for Northstowe across future phases. Whatever the outcome of this round, the need does not go away — and the case for it is one we will keep making, openly and constructively.</p>
+
+  <div class="note">
+    <strong>Our aim is transparency, not grievance.</strong> We accept the council's right to decide. We have asked the council, in writing, for the detailed scoring of both bids so that the community can understand how the published criteria were applied. We would welcome the opportunity to present our perspective to local media and to the committees that will consider this recommendation.
+  </div>
+
+  <h2><span class="num">6.</span>Sources</h2>
+  <p style="font-size:15px;color:var(--muted);margin-top:4px;">Every item below is publicly available. Links open the original.</p>
+
+  <p style="font-family:'Fraunces',serif;font-weight:600;margin:18px 0 4px;">Council (official)</p>
+  <ul class="sources">
+    <li>SCDC press release — <a href="https://www.scambs.gov.uk/news/milestone-reached-for-northstowes-first-community-faith-site-following-bidding-process">Milestone reached for Northstowe's first community faith site</a></li>
+    <li>SCDC engagement portal — <a href="https://engage.scambs.gov.uk/projects/northstowe-phase-1-faith-and-community-land-allocation">Northstowe Phase 1 Faith and Community Land Allocation</a></li>
+    <li>SCDC — <a href="https://www.scambs.gov.uk/community-and-people/northstowe/faith-and-community-land">Faith and Community Land</a></li>
+  </ul>
+
+  <p style="font-family:'Fraunces',serif;font-weight:600;margin:18px 0 4px;">Coverage of the result (27–28 May 2026)</p>
+  <ul class="sources">
+    <li>BBC News — <a href="https://www.bbc.co.uk/news/articles/cq8p1777505o">Christian group to run Northstowe's first community hub</a></li>
+    <li>Cambridgeshire Live — <a href="https://www.cambridge-news.co.uk/news/local-news/religious-group-wins-bid-999-34021138">Religious group wins bid for 999-year land leasehold</a></li>
+    <li>Premier Christian News — <a href="https://premierchristian.news/en/news/article/christian-group-wins-bid-to-build-first-community-hub-in-new-cambridgeshire-town">Christian group wins bid to lead landmark community hub</a></li>
+    <li>Northstowe Church Network — <a href="https://www.northstowe.church/news">Project update: "still formal council steps to follow"</a></li>
+  </ul>
+
+  <p style="font-family:'Fraunces',serif;font-weight:600;margin:18px 0 4px;">Earlier coverage &amp; bid promotion (2025 – Apr 2026)</p>
+  <ul class="sources">
+    <li>BBC News — <a href="https://www.aol.com/articles/hindu-christian-groups-bid-towns-074234360.html">Hindu and Christian groups bid for new town's hub</a> (public-feedback stage)</li>
+    <li>Times of India — <a href="https://timesofindia.indiatimes.com/world/uk/uk-hindu-group-bids-against-christian-muslim-group-for-same-piece-of-faith-land/articleshow/130697922.cms">Hindu group bids against Christian-Muslim group for same faith land</a></li>
+    <li>United Reformed Church — <a href="https://urc.org.uk/northstowe-faith-community-makes-bid-to-help-shape-spiritual-life-of-town/">Northstowe faith community makes bid</a></li>
+    <li>URC Eastern Synod — <a href="https://urceastern.org.uk/christian-and-muslim-groups-work-together-in-bid-for-northstowes-first-faith-and-community-space/">Christian and Muslim groups work together in bid</a></li>
+    <li>Council for World Mission — <a href="https://www.cwmission.org/news/member-church-news/urc-northstowe-church-network-launches-joint-land-lease-bid-with-local-muslim-community/">NCN launches joint land lease bid with local Muslim community</a></li>
+    <li>Cambridge Muslim Hub — <a href="https://cambridgemuslimhub.com/northstowe-faith-community-space/">Christian and Muslim groups unite to create Northstowe's first faith &amp; community space</a></li>
+    <li>Northstowe Church Network — <a href="https://www.northstowe.church/centre">A shared community &amp; faith space for Northstowe</a></li>
+  </ul>
+
+  <p style="font-family:'Fraunces',serif;font-weight:600;margin:18px 0 4px;">Community scrutiny</p>
+  <ul class="sources">
+    <li>YouTube — <a href="https://www.youtube.com/watch?v=SySge9zXMZY">Northstowe Faith Land Process Under Scrutiny: Do the officer findings match the evidence?</a></li>
+  </ul>
+
+  <footer class="sign">
+    <p>Published by <span class="org">Hindu Samaj Northstowe</span><br>
+    A registered charity serving Northstowe, Cambridge and South Cambridgeshire.</p>
+    <p style="font-size:13px;">This page presents publicly available facts and direct quotations, each linked to its source, to help residents understand the current status of the Phase 1 faith land process. Last updated 30 May 2026.</p>
+  </footer>
+
+</div>
+</body>
+</html>
